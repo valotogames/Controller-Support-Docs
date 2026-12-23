@@ -1,5 +1,5 @@
 
-<h1 align="center">Middleware Unreal-Dualsense <small style="font-size: 16px">pro</small></h1>
+<h1 align="center">Middleware Controller Support</h1>
 
 <p align="center">
 Integrate all the features of Sony's DualSense™ and DualShock 4® controllers into your Unreal Engine project.
